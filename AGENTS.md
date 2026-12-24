@@ -5,7 +5,7 @@
 `awesome-tech-blogs` is a curated Markdown list of technology and engineering blogs maintained by `@wolffaxn`.
 
 - **Content & Stack:** Pure Markdown documentation repository (no application code, build system, or runtime dependencies).
-- **Default Branch:** `master` (referenced by the last-commit badge in `README.md`).
+- **Default Branch:** `main` (referenced by the last-commit badge in `README.md`).
 - **License:** Creative Commons Attribution-ShareAlike 4.0 International (`LICENSE.txt`).
 - **CI/CD & Automation:** GitHub Actions workflows for Markdown linting (`.github/workflows/markdownlint.yml`), link checking (`.github/workflows/links.yml`), and stale issue/PR cleanup (`.github/workflows/stale.yml`), plus weekly Dependabot updates for `github-actions` (`.github/dependabot.yml`).
 
@@ -26,7 +26,7 @@
 
 ## Verification
 
-GitHub Actions automatically runs Markdown linting (`.github/workflows/markdownlint.yml`) and link checks (`.github/workflows/links.yml`) on pull requests and pushes to `master`. Because no local package manifest or scripts are committed, also verify manually after editing `README.md`:
+GitHub Actions automatically runs Markdown linting (`.github/workflows/markdownlint.yml`) and link checks (`.github/workflows/links.yml`) on pull requests and pushes to `main`. Because no local package manifest or scripts are committed, also verify manually after editing `README.md`:
 
 - Markdown formatting complies with `.markdownlint-cli2.jsonc` and links render cleanly.
 - Entries under `## Company Blogs` and `## Individual Blogs & Channels` remain sorted alphabetically and contain no duplicates.

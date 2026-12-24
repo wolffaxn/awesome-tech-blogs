@@ -3,7 +3,7 @@ name: Markdown Lint
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - "**/*.md"
       - ".markdownlint-cli2.jsonc"
