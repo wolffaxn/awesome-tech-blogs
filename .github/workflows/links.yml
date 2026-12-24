@@ -3,7 +3,7 @@ name: Link Check
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - "README.md"
       - ".github/workflows/links.yml"

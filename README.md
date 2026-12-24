@@ -1,7 +1,7 @@
 # awesome-tech-blogs
 
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0)
-[![GitHub last commit (branch)](https://img.shields.io/github/last-commit/wolffaxn/awesome-tech-blogs/master.svg)](https://github.com/wolffaxn/awesome-tech-blogs)
+[![GitHub last commit (branch)](https://img.shields.io/github/last-commit/wolffaxn/awesome-tech-blogs/main.svg)](https://github.com/wolffaxn/awesome-tech-blogs)
 
 > This is a curated list of technology and engineering blogs I follow.
 
