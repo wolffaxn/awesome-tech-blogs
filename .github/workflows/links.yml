@@ -1,0 +1,35 @@
+name: Link Check
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - "README.md"
+      - ".github/workflows/links.yml"
+  pull_request:
+    paths:
+      - "README.md"
+      - ".github/workflows/links.yml"
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check links in README.md
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          args: --verbose --no-progress --max-retries 3 --retry-wait-time 5 './README.md'
+          fail: true
